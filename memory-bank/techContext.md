@@ -6,7 +6,7 @@ staleness-threshold: 90d
 tags:
   - stack/frontend
   - env/tools
-last-reviewed: 2026-05-27
+last-reviewed: 2026-06-06
 compaction_generation: 0
 source_type: canonical
 confidence: high
@@ -15,7 +15,7 @@ lineage: []
 
 # Technical Context & Stack
 
-**Last Updated**: 2026-05-27
+**Last Updated**: 2026-06-06
 
 ## Development Environment
 
@@ -30,12 +30,12 @@ lineage: []
 ## Stack
 
 ### Frontend (only — no backend)
-- **Language**: TypeScript 5.x
+- **Language**: TypeScript 6.0.3
 - **Build Tool**: Vite 8.x
-- **Template**: `vanilla-ts` (no React — keep it lean)
+- **Template**: `vanilla-ts` (no React — keep it lean; src/ is the unmodified Vite starter template)
 - **UI**: Vanilla CSS (no framework — timer UIs don't need one)
-- **Storage**: localStorage (persist timers across refreshes)
-- **Notifications**: Web Audio API (beep on timer end) + visual flash
+- **Storage**: localStorage (planned — persist timers across refreshes, not yet implemented)
+- **Notifications**: Web Audio API beep + visual flash (planned, not yet implemented)
 
 ### No Backend
 - No server, no database, no API

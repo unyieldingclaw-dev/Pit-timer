@@ -7,7 +7,7 @@ tags:
   - work/completed
   - work/in-progress
   - work/backlog
-last-reviewed: YYYY-MM-DD
+last-reviewed: 2026-06-06
 compaction_generation: 0
 source_type: canonical
 confidence: high
@@ -16,87 +16,50 @@ lineage: []
 
 # Progress Tracker
 
-**Last Updated**: [Date]
+**Last Updated**: 2026-06-06
 
-## ✅ Completed Features
+## Completed
 
-### [Category 1]
-- [x] [Feature 1]
-- [x] [Feature 2]
-- [x] [Feature 3]
+### Scaffolding
+- [x] `git init` — repository initialized
+- [x] `mb init` — memory bank populated with GrillTimer context
+- [x] Vite 8 + TypeScript 6.0.3 scaffold installed (`pnpm install` complete)
+- [x] Initial commit: `0f1ed96` — Vite starter template + PMB memory bank
 
-### [Category 2]
-- [x] [Feature 1]
-- [x] [Feature 2]
+## In Progress
 
-## 🚧 In Progress
+_Nothing in active development. Scaffolding is complete; Phase 1 feature design has not started._
 
-### [Current Work Area]
-- [x] [Completed step]
-- [x] [Completed step]
-- [ ] [Remaining step]
-- [ ] [Remaining step]
+## Planned (Not Started)
 
-### [Another Work Area]
-- [ ] [Step 1]
-- [ ] [Step 2]
+### Phase 1 — Core Timer
+- [ ] Basic single timer (start, pause, reset)
+- [ ] Multiple simultaneous timers
+- [ ] Timer labels (e.g., "Chicken thighs", "Corn")
+- [ ] Persist timer state to localStorage
 
-## 📋 Planned (Not Started)
+### Phase 2 — Alerts & Presets
+- [ ] Preset cook times by meat/food type
+- [ ] Alert when timer hits zero (Web Audio API beep + visual flash)
+- [ ] "Rest" mode (tracks resting time after cooking)
 
-### [Future Category 1]
-- [ ] [Planned item 1]
-- [ ] [Planned item 2]
-- [ ] [Planned item 3]
+### Future
+- [ ] Custom presets (user-defined meat types + times)
+- [ ] Session history (what I cooked and how long)
 
-### [Future Category 2]
-- [ ] [Planned item 1]
-- [ ] [Planned item 2]
+## Known Bugs
 
-## 🐛 Known Bugs
+None — no timer code exists yet.
 
-| Bug | Severity | Status |
-|-----|----------|--------|
-| [Bug description] | [High/Med/Low] | [Open/In Progress/Fixed] |
+## Milestones
 
-## 📊 Metrics
+### Phase 0: Scaffolding (Complete — 2026-06-06)
+- ✅ Vite + TypeScript project initialized
+- ✅ Memory bank populated
+- ✅ Initial commit
 
-### Code Stats
-- **Services**: [count]
-- **API Endpoints**: [count]
-- **Lines of Code**: [estimate]
+### Phase 1: Core Timer (Not Started)
+- Target: TBD
 
-### Test Coverage
-- **Unit Tests**: [count] passing
-- **Integration Tests**: [count] passing
-- **Total**: [count]
-
-### Performance
-| Metric | Target | Actual | Status |
-|--------|--------|--------|--------|
-| [Metric 1] | [target] | [actual] | ✅/⚠️/❌ |
-| [Metric 2] | [target] | [actual] | ✅/⚠️/❌ |
-
-## 🎯 Milestones
-
-### Phase 1: [Name] (Complete)
-- ✅ [Milestone item]
-- ✅ [Milestone item]
-- **Completed**: [Date]
-
-### Phase 2: [Name] (In Progress)
-- ✅ [Completed item]
-- 🚧 [In progress item]
-- ⏳ [Pending item]
-- **Target**: [Date]
-
-### Phase 3: [Name] (Planned)
-- [ ] [Item]
-- [ ] [Item]
-- **Target**: [Date]
-
-## 📈 Version History
-
-| Version | Date | Changes |
-|---------|------|---------|
-| [version] | [date] | [Summary] |
-| [version] | [date] | [Summary] |
+### Phase 2: Alerts & Presets (Not Started)
+- Target: TBD

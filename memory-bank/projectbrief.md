@@ -6,7 +6,7 @@ staleness-threshold: 365d
 tags:
   - requirements/core
   - constraints/non-negotiable
-last-reviewed: 2026-05-27
+last-reviewed: 2026-06-06
 compaction_generation: 0
 source_type: canonical
 confidence: high
@@ -15,7 +15,9 @@ lineage: []
 
 # Project Brief
 
-**Last Updated**: 2026-05-27
+**Last Updated**: 2026-06-06
+
+> **Status (2026-06-06):** Scaffolding stage only — Vite + TypeScript project is initialized but no timer code exists yet. src/ is the unmodified Vite vanilla-ts starter template.
 
 ## Core Purpose
 
@@ -37,7 +39,7 @@ GrillTimer is a browser-based BBQ/grill timer app. It helps a griller track cook
 ## Key Goals
 
 ### Phase 1 (Current)
-- [ ] Scaffold Vite + TypeScript project
+- [x] Scaffold Vite + TypeScript project
 - [ ] Basic single timer (start, pause, reset)
 - [ ] Multiple simultaneous timers
 - [ ] Timer labels (e.g., "Chicken thighs", "Corn")
