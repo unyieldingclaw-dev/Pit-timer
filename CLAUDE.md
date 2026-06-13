@@ -6,8 +6,28 @@
 - **Devices:** iPhone 16 Pro Max (iOS 26) · Wife's Samsung Galaxy S26+
 - **No Mac** — iOS builds happen via Expo EAS Build on Windows, not local Xcode
 - **Experience:** Minor JavaScript / React — transfers well to React Native; not a seasoned developer
-- **File storage:** Google Drive (connected via MCP in Claude Code sessions)
 - **Deployment preference:** Personal use only — no App Store, no public distribution
+
+---
+
+## Environment & Tooling
+
+- **OS:** Windows (primary dev machine)
+- **Claude Code:** Web app (`code.claude.ai`) — remote execution environment, not local
+- **Build tool:** Expo EAS Build (cloud builds for both iOS and Android)
+- **Version control:** GitHub — `unyieldingclaw-dev` org
+
+### Connected MCP Servers
+| Server | Use |
+|---|---|
+| Google Drive | File storage — read/write project files between sessions |
+| Google Calendar | Scheduling |
+| GitHub | Repo management, PRs, issues |
+| Notion | Notes / docs |
+| Zapier | Automation integrations |
+| Gamma | AI-generated presentations/docs |
+| Context7 (library docs) | Live library/SDK documentation lookups |
+| Microsoft Learn | Azure / Microsoft docs |
 
 ---
 
@@ -57,3 +77,13 @@
 - **Android first** — get the APK working on the Galaxy S26+ before worrying about iOS signing costs
 - **No over-engineering** — personal use app; skip analytics, crash reporting, telemetry, and anything App Store–oriented
 - **Handoff docs work well** — when switching between Claude sessions, a well-structured handoff doc + prototype file is the proven pattern to use
+- **CLAUDE.md is the memory** — update it at the end of any session that produces decisions, completions, or new context worth preserving
+
+---
+
+## Session Startup Checklist
+
+When starting a new Claude Code session on this repo:
+1. Read `CLAUDE.md` first (this file)
+2. Check which branch you're on — default dev branch is `claude/grilltimer-prototype-handoff-3iy29v`
+3. For GrillTimer native build work: read `GrillTimer_Handoff.md` for full context before touching any code
