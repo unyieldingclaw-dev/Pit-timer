@@ -47,8 +47,8 @@
   6. Apple Watch (V2)
 
 ### PitLogic
-- **Status:** Separate project — kept completely isolated from GrillTimer
-- **Integration:** No RFX/PitLogic integration in GrillTimer — do not revisit
+- **Status:** Separate project — kept as its own app, never merged into GrillTimer
+- **Integration:** GrillTimer will expose a data API that PitLogic can pull from — one-way only; PitLogic does not push into GrillTimer
 
 ---
 
@@ -66,7 +66,7 @@
 | Staged timer advance | Tap required between stages — not auto-advance |
 | Duration input | Drum scroll picker for HRS / MIN / SEC — preserved from prototype |
 | Flip counter input | +/− stepper (not drum picker) |
-| PitLogic integration | None |
+| PitLogic integration | One-way only — GrillTimer exposes a data API for PitLogic to pull from; no reverse integration |
 
 ---
 
