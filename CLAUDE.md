@@ -37,7 +37,7 @@
 - **Status:** Prototype validated ✅ — ready to scaffold native app
 - **Prototype files:** `GrillTimer.jsx` + `GrillTimer_Handoff.md` in this repo
 - **Repo:** `unyieldingclaw-dev/Pit-timer`, branch `claude/grilltimer-prototype-handoff-3iy29v`
-- **Next step:** New Claude Code session → fresh `GrillTimer/` folder → paste opening prompt from bottom of `GrillTimer_Handoff.md` with `GrillTimer.jsx` contents inserted
+- **Next step:** New Claude Code session on this repo → read `GrillTimer_Handoff.md` → use the opening prompt at the bottom (both `GrillTimer.jsx` and `GrillTimer_Handoff.md` are already in the repo — no manual pasting needed)
 - **Priority build order:**
   1. Silent mode override (iOS AVAudioSession / Android NotificationChannel) ← MOST CRITICAL
   2. Background timers (expo-task-manager + AsyncStorage timestamps)
@@ -64,7 +64,8 @@
 | Cook history | None |
 | App Store | No |
 | Staged timer advance | Tap required between stages — not auto-advance |
-| Flip input | +/− stepper, not drum picker |
+| Duration input | Drum scroll picker for HRS / MIN / SEC — preserved from prototype |
+| Flip counter input | +/− stepper (not drum picker) |
 | PitLogic integration | None |
 
 ---
