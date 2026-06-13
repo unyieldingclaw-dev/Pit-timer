@@ -13,6 +13,7 @@
 ## Environment & Tooling
 
 - **OS:** Windows (primary dev machine)
+- **Local GrillTimer folder:** `C:\Users\Mizzo\Claude\GrillTimer`
 - **Claude Code:** Web app (`code.claude.ai`) — remote execution environment, not local
 - **Build tool:** Expo EAS Build (cloud builds for both iOS and Android)
 - **Version control:** GitHub — `unyieldingclaw-dev` org
