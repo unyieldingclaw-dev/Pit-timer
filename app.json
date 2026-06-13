@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "GrillTimer",
+    "slug": "grilltimer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.ericnolan.grilltimer",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.ericnolan.grilltimer",
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B1A"
+      }
+    },
+    "plugins": [
+      "expo-av",
+      "expo-task-manager",
+      [
+        "expo-notifications",
+        {
+          "androidImportance": "max",
+          "androidCollapsedTitle": "GrillTimer"
+        }
+      ]
+    ]
+  }
+}
